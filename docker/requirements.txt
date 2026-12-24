@@ -1,0 +1,10 @@
+# requirements.txt of the repository without "pydrake==0.2.1": that PyPI package
+# is a wrapper of the Riot Games API, not Drake, and it overwrites
+# pydrake/__init__.py of the "drake" wheel.
+drake==1.36.0
+matplotlib==3.10.1
+networkx==3.4.2
+numpy==2.2.3
+plotly==5.24.1
+scipy==1.15.2
+tqdm==4.67.1
